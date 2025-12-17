@@ -24,28 +24,28 @@ public class StatsServiceTest {
     public void testFindMaxMonth() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
-        assertEquals(8, service.findMaxMonth(sales)); // последний месяц с 20
+        assertEquals(8, service.findMaxMonth(sales));
     }
 
     @Test
     public void testFindMinMonth() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
-        assertEquals(9, service.findMinMonth(sales)); // месяц с 7
+        assertEquals(9, service.findMinMonth(sales));
     }
 
     @Test
     public void testCountMonthsBelowAverage() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
-        assertEquals(5, service.countMonthsBelowAverage(sales)); // 8, 13, 7, 14, 14
+        assertEquals(5, service.countMonthsBelowAverage(sales));
     }
 
     @Test
     public void testCountMonthsAboveAverage() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
-        assertEquals(5, service.countMonthsAboveAverage(sales)); // 15, 17, 20, 19, 20, 18 → но 15 = среднему, не считаем
+        assertEquals(5, service.countMonthsAboveAverage(sales));
     }
 }
 

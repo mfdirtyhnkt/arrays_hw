@@ -21,7 +21,7 @@ public class StatsService {
                 maxMonth = i;
             }
         }
-        return maxMonth + 1; // номера месяцев с 1
+        return maxMonth + 1;
     }
 
     public int findMinMonth(long[] sales) {
@@ -31,7 +31,7 @@ public class StatsService {
                 minMonth = i;
             }
         }
-        return minMonth + 1; // номера месяцев с 1
+        return minMonth + 1;
     }
 
     public int countMonthsBelowAverage(long[] sales) {
